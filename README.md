@@ -1,1 +1,66 @@
-# Salary_prediction_without_using_sklearn
+# 💼 Salary Prediction using Linear Regression (from Scratch, No Sklearn!)
+
+Welcome to **Salary Prediction** 👩‍💻👨‍💻!  
+This project predicts an employee’s **salary based on years of experience** using **Linear Regression implemented from scratch** (without using scikit-learn).  
+
+The goal was to understand the **mathematics behind machine learning** — especially **gradient descent** and how regression works under the hood — rather than just using libraries.
+
+---
+
+## ✨ Features
+- 📂 Load and preprocess a dataset (`Salary_dataset.csv`)
+- 🔍 Perform **Exploratory Data Analysis (EDA)**
+- ✏️ Implement **Linear Regression from scratch**
+  - Gradient Descent algorithm for optimization
+  - Weight & bias updates
+- 📈 Visualize **actual vs predicted salaries**
+- 📊 Evaluate the model with:
+  - Mean Squared Error (MSE)
+  - R² Score
+- 🧪 Test the model with **custom input** (years of experience)
+
+---
+
+## 📊 Dataset
+The dataset contains:
+- **Experience in Years** (`experience_in_years`)
+- **Salary** (`salary`)
+
+Example:
+
+| experience_in_years | salary   |
+|----------------------|----------|
+| 1.2                 | 39344.0  |
+| 2.1                 | 43526.0  |
+| 5.3                 | 81364.0  |
+| 9.0                 | 116970.0 |
+
+---
+
+## 🛠️ Tech Stack
+- **Python**
+- **NumPy**
+- **Pandas**
+- **Matplotlib**
+- **Seaborn**
+- Implemented in **Google Colab**
+
+---
+
+## 🚀 How It Works
+1. **Split dataset** into train & test
+2. **Run gradient descent** to find optimal weight (`w`) and bias (`b`)
+3. **Predict salaries** based on the learned regression line
+4. **Evaluate accuracy** using MSE & R² Score
+5. **Visualize results** (scatter plots & regression line)
+6. **Test with custom input** to estimate salary
+
+---
+
+## 📉 Results
+- **Weight (w):** ~9469.27  
+- **Bias (b):** ~24320.47  
+- **MSE:** ~27,336,916  
+- **R² Score:** ~0.95 (Excellent Fit ✅)
+
+Sample Prediction:
