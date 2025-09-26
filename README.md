@@ -62,5 +62,34 @@ Example:
 - **Bias (b):** ~24320.47  
 - **MSE:** ~27,336,916  
 - **R² Score:** ~0.95 (Excellent Fit ✅)
+---
 
-Sample Prediction:
+
+## 🧑‍🏫 Learning Outcome
+This project helped in:
+- Understanding **gradient descent math** step-by-step
+- Learning to **implement ML models manually**
+- Strengthening concepts of **EDA and model evaluation**
+
+---
+
+## 🤝 Contributing
+Pull requests are welcome!  
+If you have ideas for improving the model, adding more evaluation metrics, or making the project cooler — feel free to contribute 🎉
+
+
+---
+
+## 📌 To-Do / Future Work
+- Add **multiple linear regression** (Salary vs Experience + Other Factors)  
+- Deploy the model with **Streamlit / Flask** for a web-based demo  
+- Compare with **sklearn implementation** for validation  
+
+---
+
+## 🏆 Final Note
+> This project proves that you don’t always need fancy libraries to start with ML.  
+> Sometimes, the best way to learn is by **building from scratch** ✨
+
+---
+
